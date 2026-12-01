@@ -7,25 +7,25 @@ cask "markdown-reviewer" do
     end
   end
 
-  version "0.55.0"
+  version "0.55.1"
 
   on_macos do
     on_arm do
-      sha256 "aea4cc23833d5dd2d345e4f08ae262f0bfe78b112f7d5089dc079c38a8e51ffd"
+      sha256 "a9020e4389a3581427a5611cb98fbe6cad08a240ea622f4e9c5dba2cf91f17f1"
       url "https://github.com/rengotaku/markdown-reviewer/releases/download/v#{version}/markdown-reviewer_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ca6d9dcd5efcede445c1158d47a966657713423f34d75e015997ec9fcf5155a5"
+      sha256 "e3e4786bdeb99b8312789f4c66b0a5f5c05b04aa135d13abab90010da4c58e8b"
       url "https://github.com/rengotaku/markdown-reviewer/releases/download/v#{version}/markdown-reviewer_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "01f44e2d8218ce1cc15ec0e7c582e7c488f11f589948c5d60b4afd143a26615f"
+      sha256 "c9e5fca1f2892a71d0dc6b2ddbc226303416ba3375a4fa4807b5aee5ecd74e5d"
       url "https://github.com/rengotaku/markdown-reviewer/releases/download/v#{version}/markdown-reviewer_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "983b17d4065d0924d6cf755a2157d9e54f26266e07eab20e0728030e0070a8e8"
+      sha256 "542e9c7ab1f364a3f2eacf2b1f559382eba4f8e9de7e2af189343ef2b5f5fbd2"
       url "https://github.com/rengotaku/markdown-reviewer/releases/download/v#{version}/markdown-reviewer_#{version}_linux_amd64.tar.gz"
     end
   end
